@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Udaya shankar R</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a  class="logo" href="index.html">UDAYA<span>.</span></a>
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page1">
+        <section class="page-hero">
+            <p class="para-blue">LET'S CONNECT</p>
+            <h1>Contact Me</h1>
+            <p>I'm open to opportunities, collaborations and conversations about software development.</p>
+        </section>
+
+        <section class="contact-grid">
+            <div class="contact-info">
+                <div class="con-card">
+                    <span>✉</span>
+                    <div>
+                        <p>EMAIL</p>
+                        <a href="mailto:udayashankar337@gmail.com">udayashankar337@gmail.com</a>
+                    </div>
+                </div>
+                <div class="con-card">
+                    <span>☎</span>
+                    <div>
+                        <p>PHONE</p>
+                        <a href="tel:+919597970527">+91 9597970527</a>
+                    </div>
+                </div>
+                <div class="con-card">
+                    <span>📍</span>
+                    <div>
+                        <p>LOCATION</p>
+                        <p class="loc">Chennai, Guindy</p>
+                    </div>
+                </div>
+                <div class="media">
+                    <a href="https://www.linkedin.com/in/udaya-shankar-r-ece-b762b72b8/" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/Udayashankar-22" target="_blank">GitHub</a>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <h2>Send a Message</h2>
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Enter Your name">
+                <span class="error" id="errname"></span>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="Enter Your email">
+                <span class="error" id="errmail"></span>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="6" placeholder="Write your message..."></textarea>
+                <span class="error" id="errmsg"></span>
+
+                <button class="submit-btn" type="submit">Send Message</button>
+                <p class="success" id="successMessage"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer><p>© 2026 Udaya Shankar R. All Rights Reserved.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
